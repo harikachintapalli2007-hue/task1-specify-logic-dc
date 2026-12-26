@@ -24,5 +24,7 @@ $monitor("A=%b B=%b C=%b Y=%b",A,B,C,Y);
 end
 endmodule
 <img width="1080" height="809" alt="WhatsApp Image 2026-12-26 at 11 48 47 AM (1)" src="https://github.com/user-attachments/assets/5354664d-6f6d-4c59-a838-7fe0224cd2f6" />
+<img width="1080" height="599" alt="WhatsApp Image 2026-12-26 at 12 14 12 PM" src="https://github.com/user-attachments/assets/83d70e3b-7ede-4c27-bfd9-afb88926927a" />
+
 
 
